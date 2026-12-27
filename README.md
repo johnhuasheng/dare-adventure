@@ -1,5 +1,22 @@
 # DARE 敢于未知
 
+跟随滚动从深海走向雪山，滑动头灯探索洞穴，在五段户外冒险中选择自己想尝试的第一步。
+
+[打开在线演示](https://johnhuasheng.github.io/dare-adventure/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/dare-adventure/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [脚本](https://github.com/johnhuasheng/dare-adventure/tree/main/js)
+- [展示素材](https://github.com/johnhuasheng/dare-adventure/tree/main/docs)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
+# DARE 敢于未知
+
 ### 从深海到雪山，跟随滚动开启一段冒险旅程
 
 **DARE 敢于未知** 是一个以户外冒险为主题的沉浸式交互网页。它将滑雪视频、洞穴头灯探索、五大冒险章节和入门选择卡片串联成一段连续的浏览体验：先感受出发的冲动，再照亮未知，随后从水下走向岩壁、天空与雪山，最后选择自己想迈出的第一步。
